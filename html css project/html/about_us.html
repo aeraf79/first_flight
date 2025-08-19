@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Quick Flight Travels</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .about-section {
+            position: relative;
+            height: 100vh;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .about-video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+            z-index: -1;
+            opacity: 0.7;
+        }
+
+        .about-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            background: rgba(0, 0, 0, 0.4);
+            padding: 20px;
+            border-radius: 12px;
+
+        }
+
+     nav ul a:hover {
+            background-color: white;
+            color: black;
+            border-radius: 5px;
+        }
+
+        
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <img src="../image/logo.png" alt="" class="logo">
+        <ul class="navbar">
+            <li >
+                <a href="/html/index.html">Home</a>
+                <a href="#locations">Locations</a>
+                <a href="#package">Packages</a>
+                <a href="#">About Us</a>
+                <a href="#">Contact Us</a>
+            </li>
+        </ul>
+
+    </nav>
+
+
+
+    <section class="about-section">
+        <video src="../image/bgvid.mp4" autoplay muted loop class="about-video"></video>
+
+        <div class="about-content">
+            <h1>About Quick Flight Travels</h1>
+            <p>
+                At <strong>Quick Flight Travels</strong>, we believe that everyone deserves to see the world without
+                breaking the bank.
+                Our mission is to offer the most affordable and exciting travel packages that help you explore the globe
+                with ease and comfort.
+            </p>
+            <p>
+                From tropical beach getaways to cultural city tours, we provide personalized travel experiences to suit
+                all kinds of travelers.
+                Our team of experienced travel experts is here to guide you every step of the way—from planning to
+                booking to taking off.
+            </p>
+            <p>
+                Join thousands of happy travelers who trust Quick Flight Travels for their adventures. Let’s make your
+                next trip unforgettable!
+            </p>
+        </div>
+    </section>
+
+
+    <section class="footer" style="margin-top: 0;">
+        <div class="footer_content">
+            <div class="footlinks">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="./register.html">Register</a></li>
+                    <li><a href="./about.html">About Us</a></li>
+                    <li><a href="./contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footlinks">
+                <h4>Connect</h4>
+                <div class="social">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="end">
+            <p>Copyright © 2022 Quick Flight Travels. All Rights Reserved.<br>
+                Website developed by: Mohd. Rahil</p>
+        </div>
+    </section>
+</body>
+
+</html>
